@@ -33,3 +33,66 @@ The designs were created to the following widths:
 
 > 💎 [Upgrade to Pro](https://www.frontendmentor.io/pro?ref=style-guide) for design file access to see all design details and get hands-on experience using a professional workflow with tools like Figma. The design file for this challenge also includes a basic design system to help you build a more accurate solution faster. 
  */
+
+ body{
+  margin: 0;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  justify-items: center;
+  margin-top: 100px;
+  padding-bottom: 667px;
+ }
+
+ .Container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  margin: 0;
+  width: 330px;
+  height: 510px;
+  border-radius: 10px;
+  background-color: hsl(0, 0%, 12%);
+ }
+
+ img{
+  width: 80px;
+  border-radius: 50%;
+  margin-top: 30px;
+ }
+
+ .name{
+  font-weight: 900;
+  font-size: 20px;
+  margin: 10px;
+  margin-top: 20px;
+  color: ;
+ }
+
+ .location{
+  font-weight: 400;
+  font-size: 14px;
+  margin: 0;
+  margin-bottom: 10px;
+  color: hsl(75, 94%, 57%);
+ }
+
+ .description{
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: hsl(0, 1%, 55%)
+ }
+
+ .one {
+  display: flex;
+  justify-content: center;
+  width: 230px;
+  border-radius: 5px;
+  height: 20px;
+  margin-bottom: 8px;
+  padding: 10px;
+  background-color: hsl(0, 0%, 20%)
+  
+
+ }
